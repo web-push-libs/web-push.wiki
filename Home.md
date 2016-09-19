@@ -1,0 +1,3 @@
+Welcome to the web-push wiki!
+
+I'm implementing chrome web push notification with the help of web push files.But after running the "src" file pop up is getting but the message is coming from somewhere that I don't know.I want to show message using payload but thats not working.The message is "The browser is updating in the background".Kindly could anyone clarify it....
